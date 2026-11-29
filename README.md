@@ -81,6 +81,6 @@ DGT (LiDAR DTM, COS 2025) · CNIG (5 m DTM) · NASA/USGS (SRTM) · INE (BGRI and
 - Text, maps, video and images: CC BY 4.0, with attribution to Gustavo Santa.
 
 ---
-Gustavo Santa · Geospatial engineering · [gustavosanta-star.github.io](https://gustavosanta-star.github.io) · ORCID [0009-0008-4266-0732](https://orcid.org/0009-0008-4266-0732)
+Gustavo Santa · Geospatial engineering · [Portfolio](https://gustavosanta-star.github.io/monsaraz-agua-alqueva/?lang=en) · ORCID [0009-0008-4266-0732](https://orcid.org/0009-0008-4266-0732)
 
 <sub>Personal project, made outside my professional work, using open data only.</sub>

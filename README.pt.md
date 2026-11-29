@@ -79,6 +79,6 @@ DGT (MDT LiDAR, COS 2025) · CNIG (MDT 5 m) · NASA/USGS (SRTM) · INE (BGRI e C
 - Texto, mapas, vídeo e imagens: CC BY 4.0, com atribuição a Gustavo Santa.
 
 ---
-Gustavo Santa · Engenharia geoespacial · [gustavosanta-star.github.io](https://gustavosanta-star.github.io) · ORCID [0009-0008-4266-0732](https://orcid.org/0009-0008-4266-0732)
+Gustavo Santa · Engenharia geoespacial · [Portfólio](https://gustavosanta-star.github.io/monsaraz-agua-alqueva/) · ORCID [0009-0008-4266-0732](https://orcid.org/0009-0008-4266-0732)
 
 <sub>Projeto pessoal, feito fora do âmbito profissional, só com dados abertos.</sub>

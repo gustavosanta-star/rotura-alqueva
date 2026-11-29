@@ -193,7 +193,7 @@
 
 <footer>
   <div class="wrap">
-    <b>Gustavo Santa</b> · <span data-en="geospatial engineering">engenharia geoespacial</span> · <a href="https://gustavosanta-star.github.io">gustavosanta-star.github.io</a> · ORCID <a href="https://orcid.org/0009-0008-4266-0732">0009-0008-4266-0732</a><br>
+    <b>Gustavo Santa</b> · <span data-en="geospatial engineering">engenharia geoespacial</span> · <a id="link-portfolio" href="https://gustavosanta-star.github.io/monsaraz-agua-alqueva/"><span data-en="Portfolio">Portfólio</span></a> · ORCID <a href="https://orcid.org/0009-0008-4266-0732">0009-0008-4266-0732</a><br>
     <span data-en="Personal project, built with open data only: DGT, CNIG, NASA/USGS (SRTM), INE, JRC/Eurostat, Dirección General del Catastro. Validation reference: Alqueva PEExt (ANEPC). ETRS89 / UTM 29N.">Projeto pessoal, feito só com dados abertos: DGT, CNIG, NASA/USGS (SRTM), INE, JRC/Eurostat, Dirección General del Catastro. Referência de validação: PEExt de Alqueva (ANEPC). ETRS89 / UTM 29N.</span>
   </div>
 </footer>
@@ -215,6 +215,8 @@
   })();
   const TITULO = {pt: document.title, en: 'What if the Alqueva dam failed? 2D hydraulic simulation'};
   function aplicarIdioma() {
+    const lp = document.getElementById('link-portfolio');
+    if (lp) lp.href = 'https://gustavosanta-star.github.io/monsaraz-agua-alqueva/' + (LANG === 'en' ? '?lang=en' : '');
     document.documentElement.lang = LANG === 'en' ? 'en' : 'pt-PT';
     document.title = TITULO[LANG];
     document.querySelectorAll('[data-en]').forEach(el => {
