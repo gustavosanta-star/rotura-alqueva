@@ -12,6 +12,7 @@ A 2D hydraulic simulation of a hypothetical scenario: the Alqueva and Pedrógão
 - 3D animation in ArcGIS Pro (46 s, 720p): [`docs/media/b1_rotura_alqueva_3d.mp4`](docs/media/b1_rotura_alqueva_3d.mp4)
 - Project page: https://gustavosanta-star.github.io/rotura-alqueva/?lang=en
 - [Technical report](docs/relatorio_tecnico.md) (in Portuguese) and [flyer (PDF)](docs/media/flyer_b1.pdf)
+- **Part 2, database:** the scenario results in PostGIS, with the exposure analysis recomputed in SQL: [guadiana-db](https://github.com/gustavosanta-star/guadiana-db)
 
 ## In numbers
 
