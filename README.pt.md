@@ -12,6 +12,7 @@ Uma simulação hidráulica 2D de um cenário hipotético: as barragens de Alque
 - Animação 3D em ArcGIS Pro (46 s, 720p): [`docs/media/b1_rotura_alqueva_3d.mp4`](docs/media/b1_rotura_alqueva_3d.mp4)
 - Página do projeto: https://gustavosanta-star.github.io/rotura-alqueva/
 - [Relatório técnico](docs/relatorio_tecnico.md) e [flyer (PDF)](docs/media/flyer_b1.pdf)
+- **Parte 2, base de dados:** os resultados do cenário em PostGIS, com a análise de exposição refeita em SQL: [guadiana-db](https://github.com/gustavosanta-star/guadiana-db)
 
 ## Em números
 
